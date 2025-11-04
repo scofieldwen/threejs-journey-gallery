@@ -8,41 +8,42 @@ type ExampleCardProps = {
   thumbnail: string
   title: string
   lessonNumber?: number
+  webSitePrefix?: string
 }
 
-export function ExampleCard({ link, originalLink, thumbnail, title, lessonNumber }: ExampleCardProps) {
+export function ExampleCard({ link, originalLink, thumbnail, title, lessonNumber, webSitePrefix }: ExampleCardProps) {
   return (
     <li className={styles['card']}>
       <Image width={300} height={300} src={thumbnail} alt="" />
       <div className={styles['card__content']}>
         <h3 className={styles['card__title']}>
           {title}
-          {lessonNumber && <span>Lesson {lessonNumber}</span>}
+          {/* {lessonNumber && <span>Lesson {lessonNumber}</span>} */}
         </h3>
 
-        <Link href={link}>
+        {/* <Link href={link}>
           <a 
             className={styles['card__sandbox-link']}
             target="_blank"
             rel="noreferrer">
             Open sandbox
           </a>
-        </Link>
-        {originalLink && <Link href={originalLink}>
+        </Link> */}
+        {/* {originalLink && <Link href={originalLink}>
           <a 
             className={styles['card__sandbox-link']}
             target="_blank"
             rel="noreferrer">
             Open original example
           </a>
-        </Link>}
-        {lessonNumber && (
+        </Link>} */}
+        {webSitePrefix && (
           <a
-            href={`https://threejs-journey.com/lessons/${lessonNumber}`}
+            href={`https://${webSitePrefix}.three.zapzone.win`}
             className={styles['card__lesson-link']}
             target="_blank"
             rel="noreferrer">
-            Open lesson {lessonNumber}
+            Open
           </a>
         )}
       </div>

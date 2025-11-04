@@ -22,11 +22,28 @@ export function ExamplesList() {
         <ExampleCard
           link="/basics/textures"
           originalLink="/original/basics/textures"
-          thumbnail="/thumbnails/basics/textures.png"
-          title="Textures"
+          thumbnail="/thumbnails/basics/house.png"
+          title="House"
           lessonNumber={11}
+          webSitePrefix="house"
         />
         <ExampleCard
+          link="/basics/textures"
+          originalLink="/original/basics/textures"
+          thumbnail="/thumbnails/basics/particle.png"
+          title="Particle"
+          lessonNumber={11}
+          webSitePrefix="particle"
+        />
+        <ExampleCard
+          link="/basics/textures"
+          originalLink="/original/basics/textures"
+          thumbnail="/thumbnails/basics/galaxy.png"
+          title="Galaxy"
+          lessonNumber={11}
+          webSitePrefix="galaxy"
+        />
+        {/* <ExampleCard
           link="/basics/materials"
           originalLink="/original/basics/materials"
           thumbnail="/thumbnails/basics/materials.png"
@@ -39,9 +56,19 @@ export function ExamplesList() {
           thumbnail="/thumbnails/basics/text3d.png"
           title="3D Text"
           lessonNumber={13}
+        /> */}
+      </ExamplesRow>
+      <ExamplesRow title='Shaders'>
+        <ExampleCard
+          link="/basics/textures"
+          originalLink="/original/basics/textures"
+          thumbnail="/thumbnails/basics/sea.png"
+          title="Sea"
+          lessonNumber={11}
+          webSitePrefix="sea"
         />
       </ExamplesRow>
-      <ExamplesRow title="Classic Techniques">
+      {/* <ExamplesRow title="Classic Techniques">
         <ExampleCard
           link="/classic-techniques/lights"
           originalLink="/original/classic-techniques/lights"
@@ -91,8 +118,8 @@ export function ExamplesList() {
           title="Scroll Based Animation"
           lessonNumber={21}
         />
-      </ExamplesRow>
-      <ExamplesRow title="Advanced Techniques">
+      </ExamplesRow> */}
+      {/* <ExamplesRow title="Advanced Techniques">
         <ExampleCard
           link="/advanced-techniques/physics"
           originalLink="/original/advanced-techniques/physics"
@@ -100,8 +127,8 @@ export function ExamplesList() {
           title="Physics"
           lessonNumber={22}
         />
-      </ExamplesRow>
-      <ExamplesRow title="Shaders">
+      </ExamplesRow> */}
+      {/* <ExamplesRow title="Shaders">
         <ExampleCard
           link="/shaders/shader-patterns"
           originalLink="/original/shaders/shader-patterns"
@@ -139,7 +166,7 @@ export function ExamplesList() {
       </ExamplesRow>
       <ExamplesRow title="Levels">
         <ExampleCard link="/levels/1" thumbnail="/thumbnails/levels/level1.png" title="Level 1" />
-      </ExamplesRow>
+      </ExamplesRow> */}
     </div>
   )
 }
